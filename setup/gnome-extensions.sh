@@ -4,7 +4,7 @@
 sudo apt-get install --assume-yes gnome-shell-extension-manager
 
 # Install GNOME Shell extensions CLI - https://github.com/essembeh/gnome-extensions-cli
-pipx install gnome-extensions-cli --system-site-packages
+pipx install gnome-extensions-cli --system-site-packages --force
 
 # Turn off default GNOME Shell extensions provided by Ubuntu
 gnome-extensions disable tiling-assistant@ubuntu.com

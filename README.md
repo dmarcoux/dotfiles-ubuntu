@@ -1,6 +1,6 @@
 # <a href="https://github.com/dmarcoux/dotfiles-ubuntu">dmarcoux/dotfiles-ubuntu</a>
 
-My Ubuntu 25.04 configuration files.
+My Ubuntu 26.04 configuration files.
 
 ## Setup
 
