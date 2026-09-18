@@ -50,9 +50,9 @@ bindkey -M isearch " " magic-space
 # This is done as one of the first steps in zsh's config to ensure CLIs installed via homebrew are available later when needed.
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
-# Run `brew bundle`, but remove all formulaes which haven't been installed with Brewfile.
+# Run `brew bundle` with Brewfile.
 # In addition, ensure Neovim is correctly set (for its desktop file symlink)
-ealias bb='brew bundle --cleanup --file=~/Brewfile && sh "$(dirname "$(chezmoi source-path)")/setup/neovim.sh"'
+ealias bb='brew bundle --file=~/Brewfile && sh "$(dirname "$(chezmoi source-path)")/setup/neovim.sh"'
 
 ##### Completion #####
 
