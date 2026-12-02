@@ -496,6 +496,11 @@ ealias jqs='jq <<<'
 
 ealias bex='bundle exec'
 
+##### OpenCode #####
+
+# Pick an OpenCode session from the list, and continue this session
+ealias osl='opencode session list | fzf --no-sort --header-lines=2 | tr --squeeze-repeats " " | cut --delimiter=" " --fields=1 | xargs --no-run-if-empty --open-tty opencode -s'
+
 ##### fzf #####
 
 # Set up fzf keybindings and fuzzy completion
